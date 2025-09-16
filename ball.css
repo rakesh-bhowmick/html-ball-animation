@@ -1,0 +1,33 @@
+.devide {
+  position: relative;
+}
+.devide div {
+  background-color: red;
+  padding: 10px;
+  border-radius: 50px;
+  box-shadow: 0px 0px 15px 0px red;
+  animation: ball 10s infinite 1s linear;
+  /* 
+  ***animation-duration: calc(30s / var(--i)); atar modhuma animation ar spred control kara jai.html page style ar modha a giya "--i 1,--i 2,--i 15", i lakha tar par value diya ami animationer ball gulo ka control korta parbo, ar akhana asa "var(--i)" ar modha ai vaba likha dila ata activate kara jaba***  
+  */
+  animation-duration: calc(30s / var(--i));
+}
+
+/* :nth-child(even), korla aktar par akta ball select hoba and tadar color change hoba/// ar jodi "evan" ar jaigai 1,2,4,5 ai gulo korla sudu particular oi ball guloi select hoba and sudu particular oder color guloi change hoba */
+.devide div:nth-child(even) {
+  background-color: yellow;
+  padding: 10px;
+  border-radius: 50px;
+  box-shadow: 0px 0px 15px 0px yellow;
+}
+@keyframes ball {
+  0% {
+    transform: translateY(100vh) scale(0);
+  }
+  /* 100% {
+
+    ***100% a aita korla animation vewport a "10vh" projonto giya animation bondho hoya jaba and ball ar size "scale" anuzai baro hoea jaba***
+
+    transform: translateY(10vh) scale(1);
+  } */
+}
